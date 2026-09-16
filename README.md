@@ -5,7 +5,8 @@ Hey, I'm Alexis, better known as **Zeny** within the Halo community. I'm a self-
 On the career side: 10+ years at [Deezer](https://www.deezer.com), a stint at [Autocode](https://autocode.com) working on the first public Halo Infinite API, and now Senior Software Engineer at [Bolero Music](https://www.boleromusic.com).
 
 ## 👨‍💻 Active Projects
- 
+
+- [**babees.app**](https://babees.app): Babees helps couples find the perfect baby name by discovering, swiping, and matching on names they both love.
 - [**waypoint.gg**](https://waypoint.gg): formerly xboxreplay.net, lets Xbox players connect, join clubs, and pull in their clips & screenshots.
 - [**gruntdotapi**](https://x.com/gruntdotapi): formerly HaloDotAPI, built during my time at Autocode. Now an X community with over 14K followers where I keep sharing Halo news and discoveries.
 - [**xboxlive-auth**](https://github.com/XboxReplay/xboxlive-auth): the most used Xbox Live (XBOX Network) OAuth module on npm, a lightweight, zero-dependency Node.js library for Xbox Network authentication.
