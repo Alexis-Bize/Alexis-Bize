@@ -6,6 +6,7 @@ On the career side: 10+ years at [Deezer](https://www.deezer.com), a stint at [A
 
 ## 👨‍💻 Active Projects
 
+- [**reforged**](https://h5reforged.dev): Reforged is a community project with one goal: bring the complete Halo 5 experience to PC.
 - [**babees.app**](https://babees.app): Babees helps couples find the perfect baby name by discovering, swiping, and matching on names they both love.
 - [**waypoint.gg**](https://waypoint.gg): formerly xboxreplay.net, lets Xbox players connect, join clubs, and pull in their clips & screenshots.
 - [**gruntdotapi**](https://x.com/gruntdotapi): formerly HaloDotAPI, built during my time at Autocode. Now an X community with over 14K followers where I keep sharing Halo news and discoveries.
